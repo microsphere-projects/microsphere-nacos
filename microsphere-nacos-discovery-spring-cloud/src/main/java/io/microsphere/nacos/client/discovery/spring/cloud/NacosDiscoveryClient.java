@@ -30,6 +30,7 @@ import org.springframework.cloud.client.discovery.DiscoveryClient;
 
 import java.util.LinkedList;
 import java.util.List;
+import java.util.function.IntFunction;
 import java.util.stream.Collectors;
 
 /**
@@ -72,19 +73,27 @@ public class NacosDiscoveryClient implements DiscoveryClient {
 
     @Override
     public List<String> getServices() {
+        return collectServiceNames(pageNumber -> serviceClient.getServiceNames(namespaceId, pageNumber));
+    }
+
+    static List<String> collectServiceNames(IntFunction<Page<String>> fetchPage) {
         List<String> allServiceNames = new LinkedList<>();
-
-        int pageNumber = 0;
-        Page<String> serviceNames = serviceClient.getServiceNames(namespaceId, pageNumber);
-
-        allServiceNames.addAll(serviceNames.getElements());
-
-        while (serviceNames.hasNext()) {
-            pageNumber = serviceNames.getPageSize();
-            serviceNames = serviceClient.getServiceNames(namespaceId, pageNumber);
-            allServiceNames.addAll(serviceNames.getElements());
+        int lastPage = 1;
+        for (int pageNumber = 1; pageNumber <= lastPage; pageNumber++) {
+            Page<String> page = fetchPage.apply(pageNumber);
+            if (page.getPageNumber() != pageNumber) {
+                throw new IllegalStateException("Expected service page " + pageNumber
+                        + " but got " + page.getPageNumber());
+            }
+            allServiceNames.addAll(page.getElements());
+            if (page.isEmpty() || !page.hasNext()) {
+                break;
+            }
+            // A growing registry must not extend this traversal indefinitely.
+            if (pageNumber == 1) {
+                lastPage = page.getTotalPages();
+            }
         }
-
         return allServiceNames;
     }
 }
