@@ -16,7 +16,8 @@
  */
 package io.microsphere.nacos.client;
 
-import java.util.Objects;
+
+import static java.util.Objects.requireNonNull;
 
 /**
  * The abstract {@link Class class} for {@link Client}
@@ -30,7 +31,7 @@ public abstract class AbstractClient implements Client {
     protected final NacosClientConfig nacosClientConfig;
 
     public AbstractClient(NacosClientConfig nacosClientConfig) {
-        Objects.requireNonNull(nacosClientConfig, "The 'nacosClientConfig' argument must not be null");
+        requireNonNull(nacosClientConfig, "The 'nacosClientConfig' argument must not be null");
         this.nacosClientConfig = nacosClientConfig;
     }
 

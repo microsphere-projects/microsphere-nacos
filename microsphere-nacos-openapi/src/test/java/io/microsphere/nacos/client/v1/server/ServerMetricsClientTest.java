@@ -20,6 +20,7 @@ import io.microsphere.nacos.client.OpenApiTest;
 import io.microsphere.nacos.client.v1.server.model.ServerMetrics;
 import org.junit.jupiter.api.Test;
 
+import static io.microsphere.nacos.client.v1.server.ServerStatus.UP;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
@@ -38,7 +39,7 @@ public class ServerMetricsClientTest extends OpenApiTest {
 
         ServerMetrics serverMetrics = client.getServerMetrics();
 
-        assertEquals(ServerStatus.UP, serverMetrics.getServerStatus());
+        assertEquals(UP, serverMetrics.getServerStatus());
         assertNotNull(serverMetrics.getServiceCount());
         assertNotNull(serverMetrics.getInstanceCount());
         assertNotNull(serverMetrics.getRaftNotifyTaskCount());

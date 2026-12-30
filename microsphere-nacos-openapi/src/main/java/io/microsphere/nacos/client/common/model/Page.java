@@ -19,6 +19,7 @@ package io.microsphere.nacos.client.common.model;
 import java.util.List;
 
 import static io.microsphere.nacos.client.util.CollectionUtils.size;
+import static java.lang.Math.ceil;
 import static java.util.Collections.emptyList;
 
 /**
@@ -44,7 +45,7 @@ public class Page<E> implements Model {
     private int pageSize;
 
     public Page(int totalElements, List<E> elements, int pageNumber, int pageSize) {
-        this((size(elements) == 0 ? 1 : (int) Math.ceil((double) totalElements / (double) pageSize)), totalElements, elements);
+        this((size(elements) == 0 ? 1 : (int) ceil((double) totalElements / (double) pageSize)), totalElements, elements);
         this.pageNumber = pageNumber;
         this.pageSize = pageSize;
     }

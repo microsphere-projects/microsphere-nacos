@@ -20,6 +20,8 @@ import java.util.Collection;
 import java.util.Iterator;
 
 import static io.microsphere.nacos.client.util.CollectionUtils.size;
+import static java.lang.Character.isWhitespace;
+import static java.lang.String.valueOf;
 
 /**
  * The utility class for {@link String}
@@ -55,7 +57,7 @@ public abstract class StringUtils {
             return true;
         }
         for (int i = 0; i < strLen; i++) {
-            if (!Character.isWhitespace(cs.charAt(i))) {
+            if (!isWhitespace(cs.charAt(i))) {
                 return false;
             }
         }
@@ -96,7 +98,7 @@ public abstract class StringUtils {
 
         int totalLength = size * (prefix.length() + suffix.length()) + (size - 1) * delim.length();
         for (Object element : coll) {
-            totalLength += String.valueOf(element).length();
+            totalLength += valueOf(element).length();
         }
 
         StringBuilder sb = new StringBuilder(totalLength);

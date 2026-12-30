@@ -17,7 +17,6 @@
 package io.microsphere.nacos.client.util;
 
 import org.junit.jupiter.api.Test;
-
 import java.io.ByteArrayInputStream;
 
 import static io.microsphere.nacos.client.util.IOUtils.DEFAULT_BUFFER_SIZE;
@@ -27,6 +26,7 @@ import static io.microsphere.nacos.client.util.IOUtils.MAX_BUFFER_SIZE;
 import static io.microsphere.nacos.client.util.IOUtils.readAsBytes;
 import static io.microsphere.nacos.client.util.IOUtils.readAsString;
 import static io.microsphere.nacos.client.util.StringUtils.EMPTY_STRING;
+import static java.lang.System.getProperty;
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
@@ -39,7 +39,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
  */
 public class IOUtilsTest {
 
-    private static final String ENCODING = System.getProperty("file.encoding");
+    private static final String ENCODING = getProperty("file.encoding");
 
     private static final byte[] TEST_BYTES;
 

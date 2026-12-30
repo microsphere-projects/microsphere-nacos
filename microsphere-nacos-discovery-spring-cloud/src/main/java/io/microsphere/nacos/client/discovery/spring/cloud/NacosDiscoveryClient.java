@@ -27,10 +27,10 @@ import io.microsphere.nacos.client.v1.discovery.OpenApiInstanceClient;
 import io.microsphere.nacos.client.v1.discovery.OpenApiServiceClient;
 import org.springframework.cloud.client.ServiceInstance;
 import org.springframework.cloud.client.discovery.DiscoveryClient;
-
 import java.util.LinkedList;
 import java.util.List;
-import java.util.stream.Collectors;
+
+import static java.util.stream.Collectors.toList;
 
 /**
  * The {@link DiscoveryClient} class for Nacos Discovery
@@ -67,7 +67,7 @@ public class NacosDiscoveryClient implements DiscoveryClient {
         String serviceName = serviceId;
         InstancesList instancesList = instanceClient.getInstancesList(namespaceId, serviceName);
         List<Instance> instances = instancesList.getHosts();
-        return instances.stream().map(NacosServiceInstance::new).collect(Collectors.toList());
+        return instances.stream().map(NacosServiceInstance::new).collect(toList());
     }
 
     @Override

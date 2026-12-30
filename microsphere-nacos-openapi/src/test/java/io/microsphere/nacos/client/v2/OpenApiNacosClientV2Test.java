@@ -17,7 +17,6 @@
 package io.microsphere.nacos.client.v2;
 
 import io.microsphere.nacos.client.OpenApiTest;
-import io.microsphere.nacos.client.common.discovery.model.DeleteInstance;
 import io.microsphere.nacos.client.common.discovery.model.Instance;
 import io.microsphere.nacos.client.common.discovery.model.NewInstance;
 import io.microsphere.nacos.client.v2.client.model.ClientDetail;
@@ -25,14 +24,15 @@ import io.microsphere.nacos.client.v2.client.model.ClientInfo;
 import io.microsphere.nacos.client.v2.client.model.ClientInstance;
 import io.microsphere.nacos.client.v2.client.model.ClientSubscriber;
 import org.junit.jupiter.api.Test;
-
 import java.util.List;
 
 import static io.microsphere.nacos.client.common.discovery.ConsistencyType.EPHEMERAL;
+import static io.microsphere.nacos.client.common.discovery.model.DeleteInstance.build;
 import static io.microsphere.nacos.client.v1.discovery.OpenApiInstanceClientTest.TEST_INSTANCE_IP;
 import static io.microsphere.nacos.client.v1.discovery.OpenApiInstanceClientTest.TEST_INSTANCE_PORT;
 import static io.microsphere.nacos.client.v1.discovery.OpenApiInstanceClientTest.assertBaseInstance;
 import static io.microsphere.nacos.client.v1.discovery.OpenApiInstanceClientTest.createInstance;
+import static java.lang.System.currentTimeMillis;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
@@ -55,7 +55,7 @@ public class OpenApiNacosClientV2Test extends OpenApiTest {
     protected void setup() {
         this.client = new OpenApiNacosClientV2(this.openApiClient, this.nacosClientConfig);
         this.instance = createInstance();
-        this.client.deregister(DeleteInstance.build(this.instance));
+        this.client.deregister(build(this.instance));
     }
 
     @Test
@@ -113,7 +113,7 @@ public class OpenApiNacosClientV2Test extends OpenApiTest {
         assertTrue(subscribedClients.isEmpty());
 
         // deregister
-        assertTrue(client.deregister(DeleteInstance.build(instance)));
+        assertTrue(client.deregister(build(instance)));
 
     }
 
@@ -126,7 +126,7 @@ public class OpenApiNacosClientV2Test extends OpenApiTest {
     private void assertClientDetail(ClientDetail clientDetail, String clientId) {
         assertEquals(clientId, clientDetail.getClientId());
         assertTrue(clientDetail.isEphemeral());
-        assertTrue(clientDetail.getLastUpdatedTime() < System.currentTimeMillis());
+        assertTrue(clientDetail.getLastUpdatedTime() < currentTimeMillis());
         assertEquals("ipPort", clientDetail.getClientType());
         assertEquals(TEST_INSTANCE_IP, clientDetail.getClientIp());
         assertEquals(TEST_INSTANCE_PORT, clientDetail.getClientPort());

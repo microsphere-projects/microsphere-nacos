@@ -23,7 +23,6 @@ import io.microsphere.nacos.client.common.config.event.ConfigChangedListener;
 import io.microsphere.nacos.client.common.config.model.Config;
 import io.microsphere.nacos.client.transport.OpenApiClient;
 import io.microsphere.nacos.client.transport.OpenApiRequest;
-
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.Objects;
@@ -35,7 +34,6 @@ import java.util.concurrent.ExecutionException;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Future;
 import java.util.concurrent.ScheduledExecutorService;
-import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
 
 import static io.microsphere.nacos.client.common.config.event.ConfigChangedEvent.ofCreated;
@@ -43,13 +41,16 @@ import static io.microsphere.nacos.client.common.config.event.ConfigChangedEvent
 import static io.microsphere.nacos.client.common.config.event.ConfigChangedEvent.ofModified;
 import static io.microsphere.nacos.client.constants.Constants.LISTENING_CONFIG_SEPARATOR;
 import static io.microsphere.nacos.client.http.HttpMethod.POST;
+import static io.microsphere.nacos.client.transport.OpenApiRequest.Builder.create;
 import static io.microsphere.nacos.client.transport.OpenApiRequestHeader.LONG_PULLING_TIMEOUT;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.LISTENING_CONFIGS;
 import static io.microsphere.nacos.client.v1.config.util.ConfigUtil.buildConfigId;
 import static io.microsphere.nacos.client.v1.config.util.ConfigUtil.buildListeningConfigDataPacket;
 import static java.lang.Runtime.getRuntime;
+import static java.lang.Thread.currentThread;
 import static java.util.concurrent.Executors.newSingleThreadExecutor;
 import static java.util.concurrent.Executors.newSingleThreadScheduledExecutor;
+import static java.util.concurrent.TimeUnit.MILLISECONDS;
 
 /**
  * The Manager class of {@link Config} Listener
@@ -154,7 +155,7 @@ class ConfigListenerManager {
             return thread;
         });
         int longPollingTimeout = nacosClientConfig.getLongPollingTimeout();
-        scheduledExecutor.scheduleAtFixedRate(this::listen, longPollingTimeout, longPollingTimeout, TimeUnit.MILLISECONDS);
+        scheduledExecutor.scheduleAtFixedRate(this::listen, longPollingTimeout, longPollingTimeout, MILLISECONDS);
         return scheduledExecutor;
     }
 
@@ -178,7 +179,7 @@ class ConfigListenerManager {
                         // Blocking if loadingConfigIds is empty
                         loadingConfigIds.wait();
                     } catch (InterruptedException e) {
-                        Thread.currentThread().interrupt();
+                        currentThread().interrupt();
                     }
                 }
             }
@@ -234,7 +235,7 @@ class ConfigListenerManager {
 
         if (listeningConfigs != null) {
             int longPollingTimeout = this.nacosClientConfig.getLongPollingTimeout();
-            OpenApiRequest request = OpenApiRequest.Builder.create(LISTENER_ENDPOINT)
+            OpenApiRequest request = create(LISTENER_ENDPOINT)
                     .method(POST)
                     .queryParameter(LISTENING_CONFIGS, listeningConfigs)
                     .header(LONG_PULLING_TIMEOUT, longPollingTimeout)
@@ -362,9 +363,9 @@ class ConfigListenerManager {
             });
             int eventProcessingTimeout = nacosClientConfig.getEventProcessingTimeout();
             try {
-                future.get(eventProcessingTimeout, TimeUnit.MILLISECONDS);
+                future.get(eventProcessingTimeout, MILLISECONDS);
             } catch (InterruptedException e) {
-                Thread.currentThread().interrupt();
+                currentThread().interrupt();
             } catch (ExecutionException e) {
                 throw new RuntimeException(e);
             } catch (TimeoutException e) {

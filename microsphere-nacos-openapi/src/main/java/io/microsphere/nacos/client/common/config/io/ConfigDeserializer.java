@@ -19,14 +19,13 @@ package io.microsphere.nacos.client.common.config.io;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParseException;
 import io.microsphere.nacos.client.common.config.ConfigClient;
-import io.microsphere.nacos.client.common.config.ConfigType;
 import io.microsphere.nacos.client.common.config.model.Config;
 import io.microsphere.nacos.client.io.GsonDeserializer;
-
 import java.lang.reflect.Type;
 import java.util.HashSet;
 import java.util.Set;
 
+import static io.microsphere.nacos.client.common.config.ConfigType.of;
 import static java.util.Arrays.asList;
 import static java.util.Collections.emptySet;
 
@@ -81,7 +80,7 @@ public class ConfigDeserializer extends BaseConfigDeserializer<Config> {
         config.setEffect(effect);
         config.setSchema(schema);
         config.setTags(parseTags(tags));
-        config.setType(type == null ? null : ConfigType.of(type));
+        config.setType(type == null ? null : of(type));
         config.setCreatedTime(createdTime);
         config.setLastModifiedTime(lastModifiedTime);
     }

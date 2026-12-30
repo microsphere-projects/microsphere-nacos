@@ -21,9 +21,11 @@ import io.microsphere.nacos.client.transport.OpenApiHttpClient;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 
-import java.util.concurrent.TimeUnit;
-
 import static java.lang.String.format;
+import static java.lang.System.getProperty;
+import static java.lang.System.getenv;
+import static java.lang.Thread.sleep;
+import static java.util.concurrent.TimeUnit.SECONDS;
 
 /**
  * Abstract Test class for Open API
@@ -51,7 +53,7 @@ public abstract class OpenApiTest {
 
     static String getServerAddress() {
         String key = SERVER_ADDRESS_PROPERTY_NAME;
-        return System.getProperty(key, System.getenv(key));
+        return getProperty(key, getenv(key));
     }
 
     @BeforeEach
@@ -82,9 +84,9 @@ public abstract class OpenApiTest {
     }
 
     protected void await(long waitTimeInSeconds) {
-        long waitTime = TimeUnit.SECONDS.toMillis(waitTimeInSeconds);
+        long waitTime = SECONDS.toMillis(waitTimeInSeconds);
         try {
-            Thread.sleep(waitTime);
+            sleep(waitTime);
         } catch (InterruptedException e) {
             throw new RuntimeException(e);
         }

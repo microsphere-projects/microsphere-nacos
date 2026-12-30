@@ -37,13 +37,13 @@ import io.microsphere.nacos.client.transport.OpenApiClient;
 import io.microsphere.nacos.client.transport.OpenApiRequest;
 import io.microsphere.nacos.client.transport.OpenApiRequestParam;
 import io.microsphere.nacos.client.util.ModelUtils;
-
 import java.util.Map;
 
 import static io.microsphere.nacos.client.http.HttpMethod.DELETE;
 import static io.microsphere.nacos.client.http.HttpMethod.GET;
 import static io.microsphere.nacos.client.http.HttpMethod.POST;
 import static io.microsphere.nacos.client.http.HttpMethod.PUT;
+import static io.microsphere.nacos.client.transport.OpenApiRequest.Builder.create;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.APP;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.CLUSTERS;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.CLUSTER_NAME;
@@ -123,8 +123,8 @@ public class OpenApiInstanceClient extends OpenApiTemplateClient implements Inst
 
         OpenApiRequestParam clusterParam = isOpenApiV1() ? CLUSTERS : CLUSTER_NAME;
 
-        OpenApiRequest request = OpenApiRequest.Builder.create(getInstancesListEndpoint())
-                .method(HttpMethod.GET)
+        OpenApiRequest request = create(getInstancesListEndpoint())
+                .method(GET)
                 .queryParameter(NAMESPACE_ID, namespaceId)
                 .queryParameter(SERVICE_GROUP_NAME, groupName)
                 .queryParameter(clusterParam, clusterName)

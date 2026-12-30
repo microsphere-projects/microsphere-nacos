@@ -17,11 +17,12 @@
 package io.microsphere.nacos.client.transport;
 
 import io.microsphere.nacos.client.http.HttpMethod;
-
 import java.util.HashMap;
 import java.util.Map;
 import java.util.function.Supplier;
 
+import static io.microsphere.nacos.client.http.HttpMethod.GET;
+import static java.lang.System.lineSeparator;
 import static java.util.Collections.emptyMap;
 import static java.util.Collections.unmodifiableMap;
 import static java.util.Objects.requireNonNull;
@@ -49,7 +50,7 @@ public class OpenApiRequest {
     protected OpenApiRequest(String endpoint, HttpMethod method, Map<String, String> queryParameters, Map<String, String> headers) {
         requireNonNull(endpoint, "The 'endpoint' argument must not be null");
         this.endpoint = endpoint;
-        this.method = method == null ? HttpMethod.GET : method;
+        this.method = method == null ? GET : method;
         this.queryParameters = queryParameters;
         this.headers = headers;
     }
@@ -96,7 +97,7 @@ public class OpenApiRequest {
     @Override
     public String toString() {
         return this.method + " " + this.endpoint +
-                System.lineSeparator() +
+                lineSeparator() +
                 "Query Params : " + this.queryParameters;
     }
 

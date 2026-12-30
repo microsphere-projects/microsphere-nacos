@@ -17,12 +17,11 @@
 package io.microsphere.nacos.client.util;
 
 import org.junit.jupiter.api.Test;
-
-import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 
 import static io.microsphere.nacos.client.util.JsonUtils.toJSON;
+import static java.util.Arrays.asList;
 import static java.util.Collections.emptyList;
 import static java.util.Collections.emptyMap;
 import static java.util.Collections.emptySet;
@@ -65,7 +64,7 @@ public class JsonUtilsTest {
 
     @Test
     public void testIterableToJSON() {
-        String json = toJSON(Arrays.asList(1, 2, 3));
+        String json = toJSON(asList(1, 2, 3));
         assertEquals("[1,2,3]", json);
 
         json = toJSON(emptyList());

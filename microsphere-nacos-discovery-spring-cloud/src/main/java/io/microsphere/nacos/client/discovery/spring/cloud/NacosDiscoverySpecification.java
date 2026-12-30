@@ -17,9 +17,10 @@
 package io.microsphere.nacos.client.discovery.spring.cloud;
 
 import org.springframework.cloud.context.named.NamedContextFactory;
-
 import java.util.Arrays;
 import java.util.Objects;
+
+import static java.util.Objects.hash;
 
 /**
  * {@link NamedContextFactory.Specification} Class for Nacos Discovery
@@ -71,7 +72,7 @@ public class NacosDiscoverySpecification implements NamedContextFactory.Specific
 
     @Override
     public int hashCode() {
-        return Objects.hash(this.name, this.configuration);
+        return hash(this.name, this.configuration);
     }
 
     @Override
