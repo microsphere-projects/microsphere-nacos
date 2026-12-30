@@ -23,7 +23,6 @@ import io.microsphere.nacos.client.http.HttpMethod;
 import io.microsphere.nacos.client.transport.OpenApiClient;
 import io.microsphere.nacos.client.transport.OpenApiRequest;
 import io.microsphere.nacos.client.transport.OpenApiResponse;
-
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedList;
@@ -33,6 +32,7 @@ import java.util.Set;
 
 import static io.microsphere.nacos.client.common.discovery.ConsistencyType.EPHEMERAL;
 import static io.microsphere.nacos.client.constants.Constants.DEFAULT_CLUSTER_NAME;
+import static io.microsphere.nacos.client.transport.OpenApiRequest.Builder.create;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.CLUSTER_NAME;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.CONSISTENCY_TYPE;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.INSTANCES;
@@ -44,6 +44,7 @@ import static io.microsphere.nacos.client.transport.OpenApiRequestParam.SERVICE_
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.SERVICE_NAME;
 import static io.microsphere.nacos.client.util.ModelUtils.buildServiceName;
 import static java.lang.String.format;
+import static java.lang.String.valueOf;
 
 /**
  * The utils for OpenAPI
@@ -94,7 +95,7 @@ public abstract class OpenApiUtils {
      * @return {@link OpenApiRequest.Builder}
      */
     public static OpenApiRequest.Builder createRequestBuilder(String endpoint, HttpMethod method, BaseInstance instance) {
-        return OpenApiRequest.Builder.create(endpoint)
+        return create(endpoint)
                 .method(method)
                 .queryParameter(NAMESPACE_ID, instance.getNamespaceId())
                 .queryParameter(SERVICE_GROUP_NAME, instance.getGroupName())
@@ -106,7 +107,7 @@ public abstract class OpenApiUtils {
 
     public static OpenApiRequest createBatchMetadataRequest(Iterable<Instance> instances, Map<String, String> metadata,
                                                             ConsistencyType consistencyType, String endpoint, HttpMethod method) {
-        OpenApiRequest.Builder requestBuilder = OpenApiRequest.Builder.create(endpoint)
+        OpenApiRequest.Builder requestBuilder = create(endpoint)
                 .method(method);
 
         Set<String> namespaceIds = new HashSet<>(2);
@@ -158,8 +159,8 @@ public abstract class OpenApiUtils {
         boolean ephemeral = instance.getEphemeral() == null ? EPHEMERAL.equals(consistencyType) : instance.getEphemeral();
         String clusterName = instance.getClusterName() == null ? DEFAULT_CLUSTER_NAME : instance.getClusterName();
         map.put("ip", instance.getIp());
-        map.put("port", String.valueOf(instance.getPort()));
-        map.put("ephemeral", String.valueOf(ephemeral));
+        map.put("port", valueOf(instance.getPort()));
+        map.put("ephemeral", valueOf(ephemeral));
         map.put("clusterName", clusterName);
         return map;
     }

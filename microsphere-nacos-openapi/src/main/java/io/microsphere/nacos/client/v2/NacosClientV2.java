@@ -31,9 +31,9 @@ import io.microsphere.nacos.client.v2.client.model.ClientDetail;
 import io.microsphere.nacos.client.v2.client.model.ClientInfo;
 import io.microsphere.nacos.client.v2.client.model.ClientInstance;
 import io.microsphere.nacos.client.v2.client.model.ClientSubscriber;
-
 import java.util.List;
 
+import static io.microsphere.nacos.client.common.discovery.ConsistencyType.EPHEMERAL;
 import static io.microsphere.nacos.client.constants.Constants.DEFAULT_GROUP_NAME;
 import static io.microsphere.nacos.client.constants.Constants.DEFAULT_NAMESPACE_ID;
 
@@ -116,7 +116,7 @@ public interface NacosClientV2 extends AuthenticationClient, ConfigClient, Servi
      * @return non-null
      */
     default List<ClientInfo> getRegisteredClients(String namespaceId, String groupName, String serviceName) {
-        return getRegisteredClients(namespaceId, groupName, serviceName, ConsistencyType.EPHEMERAL);
+        return getRegisteredClients(namespaceId, groupName, serviceName, EPHEMERAL);
     }
 
     /**
@@ -171,7 +171,7 @@ public interface NacosClientV2 extends AuthenticationClient, ConfigClient, Servi
      * @return non-null
      */
     default List<ClientInfo> getSubscribedClients(String namespaceId, String groupName, String serviceName) {
-        return getSubscribedClients(namespaceId, groupName, serviceName, ConsistencyType.EPHEMERAL);
+        return getSubscribedClients(namespaceId, groupName, serviceName, EPHEMERAL);
     }
 
     /**

@@ -21,10 +21,10 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParseException;
 import io.microsphere.nacos.client.io.GsonDeserializer;
 import io.microsphere.nacos.client.v1.server.ServerMetricsClient;
-import io.microsphere.nacos.client.v1.server.ServerStatus;
 import io.microsphere.nacos.client.v1.server.model.ServerMetrics;
-
 import java.lang.reflect.Type;
+
+import static io.microsphere.nacos.client.v1.server.ServerStatus.valueOf;
 
 /**
  * The {@link GsonDeserializer} class for {@link ServerMetrics}
@@ -77,7 +77,7 @@ public class ServerMetricsDeserializer extends GsonDeserializer<ServerMetrics> {
         float memoryUsage = getFloat(jsonObject, MEMORY_USAGE_MEMBER_NAME);
 
         ServerMetrics serverMetrics = new ServerMetrics();
-        serverMetrics.setServerStatus(ServerStatus.valueOf(status));
+        serverMetrics.setServerStatus(valueOf(status));
         serverMetrics.setServiceCount(serviceCount);
         serverMetrics.setInstanceCount(instanceCount);
         serverMetrics.setRaftNotifyTaskCount(raftNotifyTaskCount);

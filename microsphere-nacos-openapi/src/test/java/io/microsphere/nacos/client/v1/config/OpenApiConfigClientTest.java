@@ -27,12 +27,17 @@ import io.microsphere.nacos.client.common.config.model.HistoryConfig;
 import io.microsphere.nacos.client.common.config.model.NewConfig;
 import io.microsphere.nacos.client.common.model.Page;
 import org.junit.jupiter.api.Test;
-
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 import java.util.concurrent.atomic.AtomicReference;
 
+import static io.microsphere.nacos.client.common.config.ConfigClient.DEFAULT_PAGE_SIZE;
+import static io.microsphere.nacos.client.common.config.ConfigType.TEXT;
+import static io.microsphere.nacos.client.common.config.event.ConfigChangedEvent.Kind.CREATED;
+import static io.microsphere.nacos.client.common.config.event.ConfigChangedEvent.Kind.DELETED;
+import static io.microsphere.nacos.client.common.config.event.ConfigChangedEvent.Kind.MODIFIED;
+import static java.lang.Thread.sleep;
 import static java.util.Arrays.asList;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
@@ -68,7 +73,7 @@ public class OpenApiConfigClientTest extends OpenApiTest {
 
     public static final String TEST_CONFIG_SCHEMA = "test config schema";
 
-    public static final ConfigType CONFIG_TYPE = ConfigType.TEXT;
+    public static final ConfigType CONFIG_TYPE = TEXT;
 
     public static final int LONG_POLLING_TIMEOUT = 5000;
 
@@ -103,7 +108,7 @@ public class OpenApiConfigClientTest extends OpenApiTest {
         assertTrue(client.publishConfig(newConfig));
 
         awaitEvent(eventRef);
-        assertConfigChangedEvent(eventRef, ConfigChangedEvent.Kind.CREATED, newConfig.getContent());
+        assertConfigChangedEvent(eventRef, CREATED, newConfig.getContent());
 
 
         // test publishConfigContent() to update the content
@@ -111,13 +116,13 @@ public class OpenApiConfigClientTest extends OpenApiTest {
         assertTrue(client.publishConfigContent(TEST_NAMESPACE_ID, TEST_GROUP_NAME, TEST_DATA_ID, newContent));
 
         awaitEvent(eventRef);
-        assertConfigChangedEvent(eventRef, ConfigChangedEvent.Kind.MODIFIED, newContent);
+        assertConfigChangedEvent(eventRef, MODIFIED, newContent);
 
         // test getHistoryConfigs()
         Page<HistoryConfig> page = client.getHistoryConfigs(TEST_NAMESPACE_ID, TEST_GROUP_NAME, TEST_DATA_ID);
         assertTrue(page.isFirst());
         assertEquals(1, page.getPageNumber());
-        assertEquals(ConfigClient.DEFAULT_PAGE_SIZE, page.getPageSize());
+        assertEquals(DEFAULT_PAGE_SIZE, page.getPageSize());
         List<HistoryConfig> historyConfigs = page.getElements();
         assertTrue(historyConfigs.size() > 1);
         HistoryConfig historyConfig = historyConfigs.get(0);
@@ -154,7 +159,7 @@ public class OpenApiConfigClientTest extends OpenApiTest {
         assertTrue(client.deleteConfig(TEST_NAMESPACE_ID, TEST_GROUP_NAME, TEST_DATA_ID));
 
         awaitEvent(eventRef);
-        assertConfigChangedEvent(eventRef, ConfigChangedEvent.Kind.DELETED, newContent);
+        assertConfigChangedEvent(eventRef, DELETED, newContent);
     }
 
     private void assertConfigChangedEvent(AtomicReference<ConfigChangedEvent> eventRef, ConfigChangedEvent.Kind kind, String content) {
@@ -169,7 +174,7 @@ public class OpenApiConfigClientTest extends OpenApiTest {
 
     private void awaitEvent(AtomicReference<ConfigChangedEvent> eventRef) throws InterruptedException {
         while (eventRef.get() == null) {
-            Thread.sleep(1000);
+            sleep(1000);
         }
     }
 

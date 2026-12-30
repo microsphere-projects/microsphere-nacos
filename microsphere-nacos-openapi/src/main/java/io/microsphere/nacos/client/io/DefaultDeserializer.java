@@ -16,16 +16,15 @@
  */
 package io.microsphere.nacos.client.io;
 
-
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import io.microsphere.nacos.client.NacosClientConfig;
-
 import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 import java.util.HashMap;
 import java.util.Map;
-import java.util.ServiceLoader;
+
+import static java.util.ServiceLoader.load;
 
 /**
  * The default {@link Deserializer} class based on {@link Gson}
@@ -78,7 +77,7 @@ public class DefaultDeserializer implements Deserializer {
 
     private Map<Type, GsonDeserializer> loadGsonDeserializers() {
         Map<Type, GsonDeserializer> gsonDeserializersMap = new HashMap<>();
-        for (GsonDeserializer gsonDeserializer : ServiceLoader.load(GsonDeserializer.class)) {
+        for (GsonDeserializer gsonDeserializer : load(GsonDeserializer.class)) {
             Class<?> gsonDeserializerClass = gsonDeserializer.getClass();
             Type genericSuperclass = gsonDeserializerClass.getGenericSuperclass();
             if (genericSuperclass instanceof ParameterizedType) {

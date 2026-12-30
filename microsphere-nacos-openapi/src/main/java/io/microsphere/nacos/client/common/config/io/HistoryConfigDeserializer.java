@@ -19,13 +19,14 @@ package io.microsphere.nacos.client.common.config.io;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParseException;
 import io.microsphere.nacos.client.common.config.ConfigClient;
-import io.microsphere.nacos.client.common.config.ConfigOperationType;
 import io.microsphere.nacos.client.common.config.model.HistoryConfig;
 import io.microsphere.nacos.client.io.GsonDeserializer;
-
 import java.lang.reflect.Type;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
+
+import static io.microsphere.nacos.client.common.config.ConfigOperationType.of;
+import static java.lang.Long.parseLong;
 
 /**
  * The {@link GsonDeserializer} class for {@link HistoryConfig}
@@ -67,9 +68,9 @@ public class HistoryConfigDeserializer extends BaseConfigDeserializer<HistoryCon
 
         SimpleDateFormat dateFormat = new SimpleDateFormat(DATE_FORMAT);
 
-        historyConfig.setRevision(Long.parseLong(revision));
+        historyConfig.setRevision(parseLong(revision));
         historyConfig.setLastRevision(lastRevision);
-        historyConfig.setOperationType(ConfigOperationType.of(operationType));
+        historyConfig.setOperationType(of(operationType));
         try {
             historyConfig.setCreatedTime(dateFormat.parse(createdTime).getTime());
             historyConfig.setLastModifiedTime(dateFormat.parse(lastModifiedTime).getTime());

@@ -18,12 +18,13 @@ package io.microsphere.nacos.client;
 
 import org.junit.jupiter.api.Test;
 
-import java.util.Locale;
-
 import static io.microsphere.nacos.client.ErrorCode.BAD_REQUEST;
 import static io.microsphere.nacos.client.ErrorCode.FORBIDDEN;
 import static io.microsphere.nacos.client.ErrorCode.INTERNAL_SERVER_ERROR;
 import static io.microsphere.nacos.client.ErrorCode.NOT_FOUND;
+import static java.util.Locale.ENGLISH;
+import static java.util.Locale.SIMPLIFIED_CHINESE;
+import static java.util.Locale.setDefault;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
@@ -38,7 +39,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 public class ErrorCodeTest {
 
     static {
-        Locale.setDefault(Locale.ENGLISH);
+        setDefault(ENGLISH);
     }
 
     @Test
@@ -60,7 +61,7 @@ public class ErrorCodeTest {
     public void testGetMessage() {
         for (ErrorCode errorCode : ErrorCode.values()) {
             String message = errorCode.getMessage();
-            String localedMessage = errorCode.getMessage(Locale.SIMPLIFIED_CHINESE);
+            String localedMessage = errorCode.getMessage(SIMPLIFIED_CHINESE);
             assertNotNull(message);
             assertNotNull(localedMessage);
             assertNotEquals(message, localedMessage);

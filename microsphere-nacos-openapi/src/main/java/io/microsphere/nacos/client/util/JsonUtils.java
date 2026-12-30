@@ -27,6 +27,7 @@ import java.util.StringJoiner;
 import static io.microsphere.nacos.client.util.CollectionUtils.size;
 import static java.beans.Introspector.decapitalize;
 import static java.beans.Introspector.getBeanInfo;
+import static java.lang.String.valueOf;
 import static java.util.Arrays.asList;
 
 /**
@@ -79,7 +80,7 @@ public abstract class JsonUtils {
         StringJoiner jsonBuilder = new StringJoiner(SEPARATOR, ARRAY_JSON_START, ARRAY_JSON_END);
 
         for (Object element : elements) {
-            jsonBuilder.add(String.valueOf(toValue(element)));
+            jsonBuilder.add(valueOf(toValue(element)));
         }
 
         return jsonBuilder.toString();

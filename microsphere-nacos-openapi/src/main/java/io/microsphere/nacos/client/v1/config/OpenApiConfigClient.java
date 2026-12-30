@@ -34,6 +34,7 @@ import static io.microsphere.nacos.client.constants.Constants.SEARCH_PARAM_VALUE
 import static io.microsphere.nacos.client.http.HttpMethod.DELETE;
 import static io.microsphere.nacos.client.http.HttpMethod.GET;
 import static io.microsphere.nacos.client.http.HttpMethod.POST;
+import static io.microsphere.nacos.client.transport.OpenApiRequest.Builder.create;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.CONFIG_APP;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.CONFIG_CONTENT;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.CONFIG_DATA_ID;
@@ -189,7 +190,7 @@ public class OpenApiConfigClient extends OpenApiTemplateClient implements Config
     }
 
     protected OpenApiRequest.Builder requestBuilder(String endpoint, String namespaceId, String group, String dataId, String tag, HttpMethod method) {
-        return OpenApiRequest.Builder.create(endpoint).method(method)
+        return create(endpoint).method(method)
                 .queryParameter(CONFIG_TENANT, namespaceId)
                 .queryParameter(CONFIG_GROUP, group)
                 .queryParameter(CONFIG_DATA_ID, dataId)

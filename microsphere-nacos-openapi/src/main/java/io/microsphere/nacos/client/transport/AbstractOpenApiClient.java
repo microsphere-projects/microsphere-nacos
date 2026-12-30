@@ -21,12 +21,12 @@ import io.microsphere.nacos.client.NacosClientConfig;
 import io.microsphere.nacos.client.common.model.Result;
 import io.microsphere.nacos.client.io.DeserializationException;
 import io.microsphere.nacos.client.io.Deserializer;
-
 import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 
 import static io.microsphere.nacos.client.ErrorCode.CLIENT_ERROR;
 import static io.microsphere.nacos.client.ErrorCode.DESERIALIZATION_ERROR;
+import static io.microsphere.nacos.client.ErrorCode.valueOf;
 import static io.microsphere.nacos.client.transport.OpenApiRequest.Builder.from;
 import static io.microsphere.nacos.client.transport.OpenApiRequestParam.ACCESS_TOKEN;
 import static io.microsphere.nacos.client.util.IOUtils.readAsString;
@@ -94,7 +94,7 @@ public abstract class AbstractOpenApiClient implements OpenApiClient {
             throw new OpenApiClientException(CLIENT_ERROR, e.getMessage(), e);
         }
 
-        ErrorCode errorCode = ErrorCode.valueOf(code);
+        ErrorCode errorCode = valueOf(code);
         errorMessge = isBlank(errorMessge) ? errorCode.getMessage() : errorMessge;
         String errorMessage = format("The Open API request[%s] is invalid , response status[code : %d , message : %s]",
                 request, code, errorMessge);

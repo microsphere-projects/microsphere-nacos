@@ -165,7 +165,7 @@ public interface Constants {
     /**
      * The application name that uses Nacos Client
      */
-    String APPLICATION_NAME = System.getProperty(APPLICATION_NAME_PROPERTY_NAME, DEFAULT_APPLICATION_NAME);
+    String APPLICATION_NAME = getProperty(APPLICATION_NAME_PROPERTY_NAME, DEFAULT_APPLICATION_NAME);
 
     /**
      * The maximum number of connections for Nacos Client

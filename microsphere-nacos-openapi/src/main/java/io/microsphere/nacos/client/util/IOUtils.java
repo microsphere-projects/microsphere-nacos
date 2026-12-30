@@ -17,18 +17,22 @@
 package io.microsphere.nacos.client.util;
 
 import io.microsphere.nacos.client.constants.Constants;
-
 import java.io.IOException;
 import java.io.InputStream;
 import java.net.URLEncoder;
 import java.nio.charset.Charset;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 import static io.microsphere.nacos.client.constants.Constants.DEFAULT_ENCODING;
 import static io.microsphere.nacos.client.util.StringUtils.EMPTY_STRING;
+import static java.lang.Integer.MAX_VALUE;
+import static java.lang.Integer.getInteger;
+import static java.lang.Math.min;
+import static java.lang.System.arraycopy;
 import static java.nio.charset.Charset.forName;
+import static java.util.Arrays.copyOf;
+import static java.util.Arrays.copyOfRange;
 
 /**
  * The utility class for I/O
@@ -47,9 +51,9 @@ public abstract class IOUtils {
     /**
      * The default buffer size
      */
-    public static final int DEFAULT_BUFFER_SIZE = Integer.getInteger(DEFAULT_BUFFER_SIZE_PROPERTY_NAME, 4 * 1024);
+    public static final int DEFAULT_BUFFER_SIZE = getInteger(DEFAULT_BUFFER_SIZE_PROPERTY_NAME, 4 * 1024);
 
-    static final int MAX_BUFFER_SIZE = Integer.MAX_VALUE - 8;
+    static final int MAX_BUFFER_SIZE = MAX_VALUE - 8;
 
     static final byte[] EMPTY_BYTE_ARRAY = new byte[0];
 
@@ -68,7 +72,7 @@ public abstract class IOUtils {
      * @since Java 9
      */
     public static byte[] readAsBytes(InputStream inputStream) throws IOException {
-        return readAsBytes(inputStream, Integer.MAX_VALUE);
+        return readAsBytes(inputStream, MAX_VALUE);
     }
 
     /**
@@ -124,11 +128,11 @@ public abstract class IOUtils {
         int remaining = length;
         int n;
         do {
-            byte[] buf = new byte[Math.min(remaining, DEFAULT_BUFFER_SIZE)];
+            byte[] buf = new byte[min(remaining, DEFAULT_BUFFER_SIZE)];
             int nread = 0;
 
             // read to EOF which may read more or less than buffer size
-            while ((n = inputStream.read(buf, nread, Math.min(buf.length - nread, remaining))) > 0) {
+            while ((n = inputStream.read(buf, nread, min(buf.length - nread, remaining))) > 0) {
                 nread += n;
                 remaining -= n;
             }
@@ -138,7 +142,7 @@ public abstract class IOUtils {
                     throw new OutOfMemoryError("Required array size too large");
                 }
                 if (nread < buf.length) {
-                    buf = Arrays.copyOfRange(buf, 0, nread);
+                    buf = copyOfRange(buf, 0, nread);
                 }
                 total += nread;
                 if (result == null) {
@@ -159,15 +163,15 @@ public abstract class IOUtils {
             if (result == null) {
                 return new byte[0];
             }
-            return result.length == total ? result : Arrays.copyOf(result, total);
+            return result.length == total ? result : copyOf(result, total);
         }
 
         result = new byte[total];
         int offset = 0;
         remaining = total;
         for (byte[] b : bufs) {
-            int count = Math.min(b.length, remaining);
-            System.arraycopy(b, 0, result, offset, count);
+            int count = min(b.length, remaining);
+            arraycopy(b, 0, result, offset, count);
             offset += count;
             remaining -= count;
         }

@@ -37,7 +37,6 @@ import org.apache.http.client.methods.HttpUriRequest;
 import org.apache.http.impl.client.CloseableHttpClient;
 import org.apache.http.impl.client.HttpClientBuilder;
 import org.apache.http.impl.conn.PoolingHttpClientConnectionManager;
-
 import java.io.IOException;
 import java.net.URI;
 import java.util.Map;
@@ -46,6 +45,7 @@ import java.util.ServiceLoader;
 import static io.microsphere.nacos.client.ErrorCode.IO_ERROR;
 import static java.net.URLEncoder.encode;
 import static java.util.ServiceLoader.load;
+import static org.apache.http.client.config.RequestConfig.custom;
 
 /**
  * {@link OpenApiClient} based on {@link HttpClient}
@@ -78,7 +78,7 @@ public class OpenApiHttpClient extends AbstractOpenApiClient {
         connectionManager.setMaxTotal(maxConnections);
         connectionManager.setDefaultMaxPerRoute(maxPerRoute);
 
-        RequestConfig requestConfig = RequestConfig.custom()
+        RequestConfig requestConfig = custom()
                 .setConnectTimeout(connectionTimeout)
                 .setConnectionRequestTimeout(connectionTimeout)
                 .setSocketTimeout(readTimeout)

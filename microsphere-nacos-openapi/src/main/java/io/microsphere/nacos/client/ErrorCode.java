@@ -16,11 +16,11 @@
  */
 package io.microsphere.nacos.client;
 
-import io.microsphere.nacos.client.util.ErrorCodeControl;
-
 import java.util.Locale;
 import java.util.ResourceBundle;
 
+import static io.microsphere.nacos.client.util.ErrorCodeControl.INSTANCE;
+import static java.util.Locale.getDefault;
 import static java.util.ResourceBundle.getBundle;
 
 /**
@@ -151,7 +151,7 @@ public enum ErrorCode {
      * @see ErrorCodeResourceBundleControlProvider
      */
     public String getMessage() {
-        return getMessage(Locale.getDefault());
+        return getMessage(getDefault());
     }
 
     /**
@@ -163,7 +163,7 @@ public enum ErrorCode {
      * @see ErrorCodeResourceBundleControlProvider
      */
     public String getMessage(Locale locale) {
-        ResourceBundle resourceBundle = getBundle(ERROR_CODE_MESSAGES_BASE_NAME, locale, ErrorCodeControl.INSTANCE);
+        ResourceBundle resourceBundle = getBundle(ERROR_CODE_MESSAGES_BASE_NAME, locale, INSTANCE);
         String key = getMessageKey();
         return resourceBundle.getString(key);
     }
