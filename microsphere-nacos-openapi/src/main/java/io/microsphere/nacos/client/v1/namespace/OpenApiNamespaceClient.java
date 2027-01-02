@@ -41,7 +41,7 @@ import static io.microsphere.nacos.client.transport.OpenApiRequestParam.SHOW;
 /**
  * The {@link NamespaceClient} for <a href="https://nacos.io/en/docs/v1/open-api/#namespace">Open API</a>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see NamespaceClient
  * @since 1.0.0
  */

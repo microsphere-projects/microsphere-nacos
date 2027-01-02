@@ -35,7 +35,7 @@ import static io.microsphere.nacos.client.util.OpenApiUtils.executeAsMessageOK;
 /**
  * The {@link ServerClient} for Open API
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ServerClient
  * @since 1.0.0
  */

@@ -26,7 +26,7 @@ import static java.util.Collections.emptyList;
  * The {@link Model} {@link Class} for page
  *
  * @param <E> the type of element
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Model
  * @since 1.0.0
  */
@@ -121,7 +121,7 @@ public class Page<E> implements Model {
     /**
      * Test whether the current {@link Page} is the first one.
      *
-     * @return if the current {@link Page} is the first one, return <code>true</code>, otherwise <code>false</code>
+     * @return if the current {@link Page} is the first one, return {@code true}, otherwise {@code false}
      */
     public boolean isFirst() {
         return pageNumber == 1;
@@ -130,7 +130,7 @@ public class Page<E> implements Model {
     /**
      * Test whether the current {@link Page} is the last one.
      *
-     * @return if the current {@link Page} is the last one, return <code>true</code>, otherwise <code>false</code>
+     * @return if the current {@link Page} is the last one, return {@code true}, otherwise {@code false}
      */
     public boolean isLast() {
         return pageNumber == totalPages - 1;
@@ -139,7 +139,7 @@ public class Page<E> implements Model {
     /**
      * Test whether the current {@link Page} has a previous one.
      *
-     * @return if the current {@link Page} has a previous one, return <code>true</code>, otherwise <code>false</code>
+     * @return if the current {@link Page} has a previous one, return {@code true}, otherwise {@code false}
      */
     public boolean hasPrevious() {
         return pageNumber > 0;
@@ -148,7 +148,7 @@ public class Page<E> implements Model {
     /**
      * Test whether the current {@link Page} has a next one.
      *
-     * @return if the current {@link Page} has a next one, return <code>true</code>, otherwise <code>false</code>
+     * @return if the current {@link Page} has a next one, return {@code true}, otherwise {@code false}
      */
     public boolean hasNext() {
         return pageNumber < totalPages - 1;
@@ -157,7 +157,7 @@ public class Page<E> implements Model {
     /**
      * Test whether the current {@link Page} is empty.
      *
-     * @return if the current {@link Page} is empty, return <code>true</code>, otherwise <code>false</code>
+     * @return if the current {@link Page} is empty, return {@code true}, otherwise {@code false}
      */
     public boolean isEmpty() {
         return elements.isEmpty();

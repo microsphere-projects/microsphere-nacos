@@ -21,7 +21,7 @@ import io.microsphere.nacos.client.transport.OpenApiRequest;
 /**
  * The enumeration for HTTP Methods
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiRequest
  * @since 1.0.0
  */

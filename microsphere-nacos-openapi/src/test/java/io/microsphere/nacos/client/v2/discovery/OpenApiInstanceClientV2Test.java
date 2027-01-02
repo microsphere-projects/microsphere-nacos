@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.v1.discovery.OpenApiInstanceClientTest;
 /**
  * {@link OpenApiInstanceClientV2} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiInstanceClientV2
  * @since 1.0.0
  */

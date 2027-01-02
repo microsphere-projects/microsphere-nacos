@@ -31,7 +31,7 @@ import java.util.function.Function;
  *
  * @param <T> type for which the deserializer is being registered.
  *            It is possible that a deserializer may be asked to deserialize a specific generic type of the T.
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see JsonDeserializer
  * @since 1.0.0
  */
@@ -80,7 +80,7 @@ public abstract class GsonDeserializer<T> implements JsonDeserializer<T> {
      *
      * @param jsonObject {@link JsonObject}
      * @param memberName the member name
-     * @return the field value as {@link Boolean} if found,or <code>null</code>
+     * @return the field value as {@link Boolean} if found, or {@code null}
      */
     protected Boolean getBoolean(JsonObject jsonObject, String memberName, String... otherMemberNames) {
         return getFieldValue(jsonObject, memberName, otherMemberNames, JsonElement::getAsBoolean);
@@ -91,7 +91,7 @@ public abstract class GsonDeserializer<T> implements JsonDeserializer<T> {
      *
      * @param jsonObject {@link JsonObject}
      * @param memberName the member name
-     * @return the field value as {@link Integer} if found,or <code>null</code>
+     * @return the field value as {@link Integer} if found, or {@code null}
      */
     protected Integer getInteger(JsonObject jsonObject, String memberName, String... otherMemberNames) {
         return getFieldValue(jsonObject, memberName, otherMemberNames, JsonElement::getAsInt);
@@ -102,7 +102,7 @@ public abstract class GsonDeserializer<T> implements JsonDeserializer<T> {
      *
      * @param jsonObject {@link JsonObject}
      * @param memberName the member name
-     * @return the field value as {@link Long} if found,or <code>null</code>
+     * @return the field value as {@link Long} if found, or {@code null}
      */
     protected Long getLong(JsonObject jsonObject, String memberName, String... otherMemberNames) {
         return getFieldValue(jsonObject, memberName, otherMemberNames, JsonElement::getAsLong);
@@ -113,7 +113,7 @@ public abstract class GsonDeserializer<T> implements JsonDeserializer<T> {
      *
      * @param jsonObject {@link JsonObject}
      * @param memberName the member name
-     * @return the field value as {@link Float} if found,or <code>null</code>
+     * @return the field value as {@link Float} if found, or {@code null}
      */
     protected Float getFloat(JsonObject jsonObject, String memberName, String... otherMemberNames) {
         return getFieldValue(jsonObject, memberName, otherMemberNames, JsonElement::getAsFloat);
@@ -124,7 +124,7 @@ public abstract class GsonDeserializer<T> implements JsonDeserializer<T> {
      *
      * @param jsonObject {@link JsonObject}
      * @param memberName the member name
-     * @return the field value as {@link String} if found,or <code>null</code>
+     * @return the field value as {@link String} if found, or {@code null}
      */
     protected String getString(JsonObject jsonObject, String memberName, String... otherMemberNames) {
         return getFieldValue(jsonObject, memberName, otherMemberNames, JsonElement::getAsString);

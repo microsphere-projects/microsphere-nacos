@@ -21,7 +21,7 @@ import java.util.Collection;
 /**
  * The Utility class for {@link Collection}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Collection
  * @since 1.0.0
  */

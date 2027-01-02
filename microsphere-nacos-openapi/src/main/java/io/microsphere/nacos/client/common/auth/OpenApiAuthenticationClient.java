@@ -30,7 +30,7 @@ import static io.microsphere.nacos.client.transport.OpenApiRequestParam.USER_NAM
 /**
  * The {@link AuthenticationClient} for <a href="https://nacos.io/docs/v1/auth/">Open API</a>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AuthenticationClient
  * @since 1.0.0
  */

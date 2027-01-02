@@ -26,7 +26,7 @@ import static java.util.ResourceBundle.getBundle;
 /**
  * The Enumeration for Nacos OpenAPI Error-Code
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public enum ErrorCode {
@@ -148,7 +148,7 @@ public enum ErrorCode {
      *
      * @return the message for {@link ErrorCode}
      * @see ResourceBundle
-     * @see ErrorCodeResourceBundleControlProvider
+     * @see io.microsphere.nacos.client.util.ErrorCodeControl
      */
     public String getMessage() {
         return getMessage(getDefault());
@@ -160,7 +160,7 @@ public enum ErrorCode {
      * @param locale {@link Locale}
      * @return the message for {@link ErrorCode}
      * @see ResourceBundle
-     * @see ErrorCodeResourceBundleControlProvider
+     * @see io.microsphere.nacos.client.util.ErrorCodeControl
      */
     public String getMessage(Locale locale) {
         ResourceBundle resourceBundle = getBundle(ERROR_CODE_MESSAGES_BASE_NAME, locale, INSTANCE);

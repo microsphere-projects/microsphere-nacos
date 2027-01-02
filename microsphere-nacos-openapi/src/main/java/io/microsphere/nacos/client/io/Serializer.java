@@ -26,7 +26,7 @@ import static io.microsphere.nacos.client.util.IOUtils.DEFAULT_BUFFER_SIZE;
 /**
  * Serializer interface
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Serializable
  * @since 1.0.0
  */

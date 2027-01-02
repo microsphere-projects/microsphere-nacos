@@ -21,7 +21,7 @@ import java.io.Serializable;
 /**
  * The Marker interface for all Models
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Serializable
  * @since 1.0.0
  */

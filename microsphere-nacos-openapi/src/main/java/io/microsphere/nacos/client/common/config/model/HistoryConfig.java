@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.common.model.Model;
 /**
  * The {@link Model model} {@link Class} for Nacos History Configuration
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see BaseConfig
  * @since 1.0.0
  */

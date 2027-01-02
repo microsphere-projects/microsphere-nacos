@@ -24,7 +24,7 @@ import static java.util.Objects.requireNonNull;
 /**
  * The RuntimeException sub-type of Nacos Client Execution
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see NacosClientException
  * @since 1.0.0
  */

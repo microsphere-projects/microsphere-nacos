@@ -34,7 +34,7 @@ import static io.microsphere.nacos.client.constants.Constants.DEFAULT_ENCODING;
 /**
  * {@link ResourceBundle.Control} for {@link ErrorCode}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ResourceBundle.Control
  * @see ErrorCode
  * @since 1.0.0

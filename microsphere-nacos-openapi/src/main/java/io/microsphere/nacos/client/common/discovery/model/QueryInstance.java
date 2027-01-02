@@ -21,7 +21,7 @@ import io.microsphere.nacos.client.common.model.Model;
 /**
  * The {@link Model model} {@link Class} of Service Instance to query
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see BaseInstance
  * @since 1.0.0
  */

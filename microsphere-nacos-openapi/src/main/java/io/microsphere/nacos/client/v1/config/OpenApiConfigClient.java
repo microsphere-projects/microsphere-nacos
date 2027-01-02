@@ -59,7 +59,7 @@ import static io.microsphere.nacos.client.util.StringUtils.collectionToCommaDeli
 /**
  * The {@link ConfigClient} for for <a href="https://nacos.io/en/docs/v2/open-api/#configuration-management">Open API V1 - Configuration Management</a>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ConfigClient
  * @see OpenApiTemplateClient
  * @since 1.0.0

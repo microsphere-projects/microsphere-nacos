@@ -29,7 +29,7 @@ import static io.microsphere.nacos.client.v1.server.ServerStatus.valueOf;
 /**
  * The {@link GsonDeserializer} class for {@link ServerMetrics}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ServerMetrics
  * @see ServerMetricsClient#getServerMetrics()
  * @see GsonDeserializer
@@ -56,7 +56,7 @@ public class ServerMetricsDeserializer extends GsonDeserializer<ServerMetrics> {
     private static final String MEMORY_USAGE_MEMBER_NAME = "mem";
 
     /**
-     * Deserialize an instance of {@link ServerStatus}
+     * Deserialize an instance of {@link ServerMetrics}
      *
      * @param json    The Json data being deserialized
      * @param typeOfT The type of the Object to deserialize to

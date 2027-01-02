@@ -24,7 +24,7 @@ import java.io.OutputStream;
 /**
  * The default {@link Serializer} based on {@link Gson}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Serializer
  * @since 1.0.0
  */

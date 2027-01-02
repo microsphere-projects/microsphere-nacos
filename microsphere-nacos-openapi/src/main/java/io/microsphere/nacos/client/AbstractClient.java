@@ -22,7 +22,7 @@ import static java.util.Objects.requireNonNull;
 /**
  * The abstract {@link Class class} for {@link Client}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Client
  * @since 1.0.0
  */

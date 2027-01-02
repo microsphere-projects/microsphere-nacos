@@ -32,7 +32,7 @@ import static io.microsphere.nacos.client.util.OpenApiUtils.executeAsResultMessa
 /**
  * The {@link Service} for <a href="https://nacos.io/en/docs/v2/open-api/#service-discovery">Open API V2 - Service Discovery</a>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ServiceClient
  * @see OpenApiServiceClient
  * @see OpenApiClient

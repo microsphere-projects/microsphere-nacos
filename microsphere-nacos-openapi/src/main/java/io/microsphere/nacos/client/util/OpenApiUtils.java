@@ -49,7 +49,7 @@ import static java.lang.String.valueOf;
 /**
  * The utils for OpenAPI
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiClient
  * @see OpenApiRequest
  * @see OpenApiResponse
@@ -67,7 +67,7 @@ public abstract class OpenApiUtils {
      *
      * @param openApiClient {@link OpenApiClient}
      * @param request       {@link OpenApiRequest}
-     * @return <code>true</code> if OK, otherwise <code>false</code>
+     * @return {@code true} if OK, otherwise {@code false}
      */
     public static boolean executeAsMessageOK(OpenApiClient openApiClient, OpenApiRequest request) {
         String message = openApiClient.execute(request, String.class);
@@ -79,7 +79,7 @@ public abstract class OpenApiUtils {
      *
      * @param openApiClient {@link OpenApiClient}
      * @param request       {@link OpenApiRequest}
-     * @return <code>true</code> if OK, otherwise <code>false</code>
+     * @return {@code true} if OK, otherwise {@code false}
      */
     public static boolean executeAsResultMessageOK(OpenApiClient openApiClient, OpenApiRequest request) {
         String message = openApiClient.executeAsResult(request, String.class);

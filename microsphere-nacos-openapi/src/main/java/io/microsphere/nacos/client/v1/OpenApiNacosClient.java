@@ -65,7 +65,7 @@ import java.util.Map;
 /**
  * The {@link NacosClient} for Open API
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see NacosClient
  * @since 1.0.0
  */

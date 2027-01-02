@@ -28,7 +28,7 @@ import java.lang.reflect.Type;
 /**
  * The {@link GsonDeserializer} for {@link Server}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Server
  * @see ServersListClient#getServersList()
  * @see GsonDeserializer

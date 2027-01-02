@@ -27,7 +27,7 @@ import static io.microsphere.nacos.client.constants.Constants.PAGE_SIZE;
 /**
  * The Client for Nacos {@link Service}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Page
  * @see Namespace
  * @since 1.0.0
@@ -39,7 +39,7 @@ public interface ServiceClient extends Client {
      * Create a new {@link Service}
      *
      * @param service {@link Service}
-     * @return <code>true</code> if successful, otherwise <code>false</code>
+     * @return {@code true} if successful, otherwise {@code false}
      */
     boolean createService(Service service);
 
@@ -48,7 +48,7 @@ public interface ServiceClient extends Client {
      *
      * @param namespaceId the id of {@link Namespace}
      * @param serviceName the name of service
-     * @return <code>true</code> if successful, otherwise <code>false</code>
+     * @return {@code true} if successful, otherwise {@code false}
      */
     default boolean deleteService(String namespaceId, String serviceName) {
         return deleteService(namespaceId, null, serviceName);
@@ -60,7 +60,7 @@ public interface ServiceClient extends Client {
      * @param namespaceId the id of {@link Namespace}
      * @param groupName   the name of group (optional)
      * @param serviceName the name of service
-     * @return <code>true</code> if successful, otherwise <code>false</code>
+     * @return {@code true} if successful, otherwise {@code false}
      */
     boolean deleteService(String namespaceId, String groupName, String serviceName);
 
@@ -116,7 +116,7 @@ public interface ServiceClient extends Client {
      * </table>
      *
      * @param service {@link Service}
-     * @return <code>true</code> if successful, otherwise <code>false</code>
+     * @return {@code true} if successful, otherwise {@code false}
      */
     boolean updateService(Service service);
 
@@ -125,7 +125,7 @@ public interface ServiceClient extends Client {
      *
      * @param namespaceId the id of {@link Namespace}
      * @param serviceName the name of service
-     * @return an instance of {@link Service} if found, otherwise <code>null</code>
+     * @return an instance of {@link Service} if found, otherwise {@code null}
      */
     default Service getService(String namespaceId, String serviceName) {
         return getService(namespaceId, null, serviceName);
@@ -137,7 +137,7 @@ public interface ServiceClient extends Client {
      * @param namespaceId the id of {@link Namespace}
      * @param groupName   the name of group (optional)
      * @param serviceName the name of service
-     * @return an instance of {@link Service} if found, otherwise <code>null</code>
+     * @return an instance of {@link Service} if found, otherwise {@code null}
      */
     Service getService(String namespaceId, String groupName, String serviceName);
 

@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.v1.raft.model.RaftModel;
 /**
  * The Client for Nacos {@link RaftModel RAFT} Open API V1
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see RaftModel
  * @since 1.0.0
  * @deprecated will remove in 1.4.x

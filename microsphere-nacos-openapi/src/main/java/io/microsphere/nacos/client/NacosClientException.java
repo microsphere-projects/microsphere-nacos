@@ -19,7 +19,7 @@ package io.microsphere.nacos.client;
 /**
  * The {@link RuntimeException Unchecked Exception} for Nacos Client
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see RuntimeException
  * @since 1.0.0
  */

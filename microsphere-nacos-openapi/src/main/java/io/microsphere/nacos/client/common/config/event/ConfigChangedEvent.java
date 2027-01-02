@@ -27,7 +27,7 @@ import static io.microsphere.nacos.client.common.config.event.ConfigChangedEvent
 /**
  * The {@link EventObject Event} raised when the Nacos {@link Config} is changed
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see EventObject
  * @see Config
  * @since 1.0.0
@@ -62,7 +62,7 @@ public class ConfigChangedEvent extends EventObject {
     /**
      * Get the previous {@link Config}
      *
-     * @return <code>null</code> if {@link #isCreated()}
+     * @return {@code null} if {@link #isCreated()}
      */
     public Config getPrevious() {
         return this.previous;
@@ -71,7 +71,7 @@ public class ConfigChangedEvent extends EventObject {
     /**
      * Get the current {@link Config}
      *
-     * @return <code>null</code> if {@link #isDeleted()}
+     * @return {@code null} if {@link #isDeleted()}
      */
     public Config getCurrent() {
         return this.current;
@@ -89,7 +89,7 @@ public class ConfigChangedEvent extends EventObject {
     /**
      * Whether the {@link Config} was created
      *
-     * @return <code>true</code> if the {@link Config} was created
+     * @return {@code true} if the {@link Config} was created
      */
     public boolean isCreated() {
         return CREATED.equals(getKind());
@@ -98,7 +98,7 @@ public class ConfigChangedEvent extends EventObject {
     /**
      * Whether the {@link Config} was modified
      *
-     * @return <code>true</code> if the {@link Config} was modified
+     * @return {@code true} if the {@link Config} was modified
      */
     public boolean isModified() {
         return MODIFIED.equals(getKind());
@@ -107,7 +107,7 @@ public class ConfigChangedEvent extends EventObject {
     /**
      * Whether the {@link Config} was deleted
      *
-     * @return <code>true</code> if the {@link Config} was deleted
+     * @return {@code true} if the {@link Config} was deleted
      */
     public boolean isDeleted() {
         return DELETED.equals(getKind());

@@ -43,6 +43,7 @@ import java.util.Map;
 import java.util.ServiceLoader;
 
 import static io.microsphere.nacos.client.ErrorCode.IO_ERROR;
+import static java.net.URI.create;
 import static java.net.URLEncoder.encode;
 import static java.util.ServiceLoader.load;
 import static org.apache.http.client.config.RequestConfig.custom;
@@ -50,7 +51,7 @@ import static org.apache.http.client.config.RequestConfig.custom;
 /**
  * {@link OpenApiClient} based on {@link HttpClient}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see HttpClient
  * @since 1.0.0
  */
@@ -207,7 +208,7 @@ public class OpenApiHttpClient extends AbstractOpenApiClient {
             }
         }
 
-        return URI.create(urlBuilder.toString());
+        return create(urlBuilder.toString());
     }
 
     private String buildRootPath(NacosClientConfig config) {

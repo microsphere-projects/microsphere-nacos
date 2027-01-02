@@ -37,7 +37,7 @@ import static java.util.Arrays.copyOfRange;
 /**
  * The utility class for I/O
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AutoCloseable
  * @since 1.0.0
  */

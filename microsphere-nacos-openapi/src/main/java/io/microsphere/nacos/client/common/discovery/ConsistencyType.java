@@ -21,7 +21,7 @@ import java.util.Map;
 /**
  * The enumeration of consistency types
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see InstanceClient#batchUpdateMetadata(Iterable, Map, ConsistencyType)
  * @since 1.0.0
  */
