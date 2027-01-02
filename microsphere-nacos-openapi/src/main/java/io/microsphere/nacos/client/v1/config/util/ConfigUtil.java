@@ -27,7 +27,7 @@ import static io.microsphere.nacos.client.util.IOUtils.encode;
 /**
  * The Utility class for Nacos Configuration
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Config
  * @since 1.0.0
  */

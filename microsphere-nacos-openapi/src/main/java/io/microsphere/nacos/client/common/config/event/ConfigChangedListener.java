@@ -23,7 +23,7 @@ import java.util.EventListener;
 /**
  * The {@link EventListener} for {@link ConfigChangedEvent}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ConfigChangedEvent
  * @see EventListener
  * @see Config

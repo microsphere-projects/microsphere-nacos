@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.v1.server.ServerStatus;
 /**
  * The {@link Model model} {@link Class} of Server Metrics
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Model
  * @since 1.0.0
  */

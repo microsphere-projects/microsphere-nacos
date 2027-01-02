@@ -27,7 +27,7 @@ import static io.microsphere.nacos.client.transport.OpenApiRequest.Builder.creat
 /**
  * The {@link RaftClient} for Open API
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see RaftClient
  * @since 1.0.0
  */

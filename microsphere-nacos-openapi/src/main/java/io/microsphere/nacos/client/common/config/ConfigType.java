@@ -21,7 +21,7 @@ import io.microsphere.nacos.client.common.config.model.Config;
 /**
  * The enumeration of Nacos Configuration types
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Enum
  * @see Config
  * @since 1.0.0

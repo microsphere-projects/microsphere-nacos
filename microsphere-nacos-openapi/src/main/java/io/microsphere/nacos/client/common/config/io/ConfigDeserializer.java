@@ -32,7 +32,7 @@ import static java.util.Collections.emptySet;
 /**
  * The {@link GsonDeserializer} for {@link Config}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Config
  * @see ConfigClient#getConfig(String, String, String)
  * @see BaseConfigDeserializer

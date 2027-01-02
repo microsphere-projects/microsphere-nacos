@@ -22,7 +22,7 @@ import java.util.Objects;
  * The {@link Model} {@link Class} for Result.
  *
  * @author <a href="mailto:liaochuntao@live.com">liaochuntao</a>
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  */
 public class Result<T> implements Model {
 

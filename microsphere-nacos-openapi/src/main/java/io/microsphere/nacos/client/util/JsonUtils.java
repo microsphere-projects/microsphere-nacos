@@ -33,7 +33,7 @@ import static java.util.Arrays.asList;
 /**
  * The utility class for JSON
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public abstract class JsonUtils {

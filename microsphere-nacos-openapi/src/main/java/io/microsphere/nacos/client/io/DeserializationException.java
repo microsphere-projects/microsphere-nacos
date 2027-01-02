@@ -21,7 +21,7 @@ import io.microsphere.nacos.client.NacosClientException;
 /**
  * The {@link RuntimeException Unchecked Exception} for Deserialization
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see NacosClientException
  * @since 1.0.0
  */

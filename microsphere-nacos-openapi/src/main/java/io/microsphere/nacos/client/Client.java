@@ -19,7 +19,7 @@ package io.microsphere.nacos.client;
 /**
  * The interface for Nacos Client
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public interface Client {

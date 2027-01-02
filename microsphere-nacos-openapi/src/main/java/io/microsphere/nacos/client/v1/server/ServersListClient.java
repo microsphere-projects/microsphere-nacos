@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.v1.server.model.ServersList;
 /**
  * The Nacos Client for {@link ServersList} Open API V1
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ServersList
  * @since 1.0.0
  */

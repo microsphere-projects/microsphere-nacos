@@ -30,7 +30,7 @@ import static java.util.Objects.requireNonNull;
 /**
  * The Nacos request for Open API
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiRequestParam
  * @see OpenApiRequestHeader
  * @see OpenApiClient

@@ -30,7 +30,7 @@ import static java.util.Objects.requireNonNull;
 /**
  * The abstract template class of {@link OpenApiClient} is extended by Client implementations
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiClient
  * @since 1.0.0
  */

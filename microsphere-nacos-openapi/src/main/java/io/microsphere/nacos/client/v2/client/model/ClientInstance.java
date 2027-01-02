@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.common.model.Model;
 /**
  * The {@link BaseInstance} {@link Model} {@link Class} for client
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see BaseInstance
  * @since 1.0.0
  */

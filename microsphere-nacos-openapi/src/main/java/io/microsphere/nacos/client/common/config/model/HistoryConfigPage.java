@@ -23,7 +23,7 @@ import java.util.List;
 /**
  * The {@link Page} {@link Class} for {@link HistoryConfig}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see HistoryConfig
  * @see Page
  * @since 1.0.0

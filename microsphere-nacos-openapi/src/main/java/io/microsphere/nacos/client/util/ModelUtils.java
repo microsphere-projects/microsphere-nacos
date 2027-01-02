@@ -31,7 +31,7 @@ import static io.microsphere.nacos.client.constants.Constants.GROUP_SERVICE_NAME
 /**
  * The Utilities for Nacos {@link Model}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Model
  * @since 1.0.0
  */

@@ -28,7 +28,7 @@ import static io.microsphere.nacos.client.util.TypeUtils.ofParameterizedType;
 /**
  * The Nacos Client for Open API
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiRequest
  * @see OpenApiRequestParam
  * @see OpenApiResponse

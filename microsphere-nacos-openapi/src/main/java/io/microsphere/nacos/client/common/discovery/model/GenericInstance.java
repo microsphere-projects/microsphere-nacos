@@ -23,7 +23,7 @@ import java.util.Map;
 /**
  * The generic {@link Model model} {@link Class} of Service Instance
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see BaseInstance
  * @since 1.0.0
  */

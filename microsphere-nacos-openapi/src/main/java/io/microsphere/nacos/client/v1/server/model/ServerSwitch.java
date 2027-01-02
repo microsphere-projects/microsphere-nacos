@@ -25,7 +25,7 @@ import java.util.Set;
 /**
  * The {@link Model model} {@link Class} of Nacos Server Switch
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Model
  * @since 1.0.0
  */

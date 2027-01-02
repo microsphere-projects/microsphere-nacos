@@ -29,7 +29,7 @@ import static io.microsphere.nacos.client.util.StringUtils.collectionToCommaDeli
 /**
  * The enumeration for Open API Request Parameters
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiRequestHeader
  * @see OpenApiRequest
  * @see OpenApiHttpClient
@@ -383,7 +383,7 @@ public enum OpenApiRequestParam {
     }
 
     /**
-     * Covert the raw parameter value to the parameter value of query string
+     * Convert the raw parameter value to the parameter value of the query string
      *
      * @param rawValue the raw parameter value (optional)
      * @return the parameter value of query string if the {@code rawValue} is not {@code null}

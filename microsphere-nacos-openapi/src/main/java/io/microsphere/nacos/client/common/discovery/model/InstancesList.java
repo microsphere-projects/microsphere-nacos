@@ -24,7 +24,7 @@ import java.util.Objects;
 /**
  * The {@link Model model} {@link Class} of {@link Instance Instances} List
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Model
  * @since 1.0.0
  */

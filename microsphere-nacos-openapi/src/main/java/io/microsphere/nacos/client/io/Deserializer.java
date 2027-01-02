@@ -29,8 +29,7 @@ import static io.microsphere.nacos.client.util.IOUtils.readAsString;
 /**
  * The Deserializer interface
  *
- * @param <T> the type of the object to be deserialized
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiClient
  * @since 1.0.0
  */
@@ -39,10 +38,11 @@ public interface Deserializer {
     /**
      * Deserialize an object of type T from the given InputStream.
      *
+     * @param <T>              the type of the object to be deserialized
      * @param inputStream      the input stream
-     * @param deserializedType
+     * @param deserializedType the type to be deserialized
      * @return the deserialized object
-     * @throws DeserializationException
+     * @throws DeserializationException if deserialization fails
      */
     default <T> T deserialize(InputStream inputStream, Type deserializedType) throws DeserializationException {
         String content = null;
@@ -57,10 +57,11 @@ public interface Deserializer {
     /**
      * Deserialize an object of type T from the given InputStream.
      *
+     * @param <T>              the type of the object to be deserialized
      * @param content          the content
      * @param deserializedType the type to be deserialized
      * @return the deserialized object
-     * @throws DeserializationException
+     * @throws DeserializationException if deserialization fails
      */
     <T> T deserialize(String content, Type deserializedType) throws DeserializationException;
 

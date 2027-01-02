@@ -32,7 +32,7 @@ import static io.microsphere.nacos.client.constants.Constants.PAGE_NUMBER;
 /**
  * The Client for Nacos {@link Config}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Config
  * @since 1.0.0
  */
@@ -136,7 +136,7 @@ public interface ConfigClient extends Client {
      *                if not specified, the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP"} will be used.
      * @param dataId  the data id of {@link Config}
      * @param content the content of {@link Config}
-     * @return <code>true</code> if publish successfully, otherwise <code>false</code>
+     * @return {@code true} if publish successfully, otherwise {@code false}
      */
     default boolean publishConfigContent(String group, String dataId, String content) {
         return publishConfigContent(DEFAULT_NAMESPACE_ID, group, dataId, content);
@@ -152,7 +152,7 @@ public interface ConfigClient extends Client {
      *                    if not specified, the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP"} will be used.
      * @param dataId      the data id of {@link Config}
      * @param content     the content of {@link Config}
-     * @return <code>true</code> if publish successfully, otherwise <code>false</code>
+     * @return {@code true} if publish successfully, otherwise {@code false}
      */
     default boolean publishConfigContent(String namespaceId, String group, String dataId, String content) {
         return publishConfigContent(namespaceId, group, dataId, content, null);
@@ -169,7 +169,7 @@ public interface ConfigClient extends Client {
      * @param dataId      the data id of {@link Config}
      * @param content     the content of {@link Config}
      * @param configType  (optional) {@link ConfigType}
-     * @return <code>true</code> if publish successfully, otherwise <code>false</code>
+     * @return {@code true} if publish successfully, otherwise {@code false}
      */
     default boolean publishConfigContent(String namespaceId, String group, String dataId, String content, ConfigType configType) {
         return publishConfigContent(namespaceId, group, dataId, content, null, configType);
@@ -187,7 +187,7 @@ public interface ConfigClient extends Client {
      * @param content     the content of {@link Config}
      * @param tag         (optional) the tag of {@link Config}
      * @param configType  (optional) {@link ConfigType}
-     * @return <code>true</code> if publish successfully, otherwise <code>false</code>
+     * @return {@code true} if publish successfully, otherwise {@code false}
      */
     default boolean publishConfigContent(String namespaceId, String group, String dataId, String content, String tag, ConfigType configType) {
         NewConfig newConfig = getConfig(namespaceId, group, dataId);
@@ -208,7 +208,7 @@ public interface ConfigClient extends Client {
      * Publish(or Update) a {@link NewConfig New Config}
      *
      * @param newConfig a {@link NewConfig New Config}
-     * @return <code>true</code> if publish successfully, otherwise <code>false</code>
+     * @return {@code true} if publish successfully, otherwise {@code false}
      */
     boolean publishConfig(NewConfig newConfig);
 
@@ -218,7 +218,7 @@ public interface ConfigClient extends Client {
      * the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP" group}
      *
      * @param dataId the data id of {@link Config}
-     * @return <code>true</code> if delete successfully, otherwise <code>false</code>
+     * @return {@code true} if delete successfully, otherwise {@code false}
      */
     default boolean deleteConfig(String dataId) {
         return deleteConfig(DEFAULT_GROUP_NAME, dataId);
@@ -231,7 +231,7 @@ public interface ConfigClient extends Client {
      * @param group  (optional) the group of {@link Config}.
      *               if not specified, the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP"} will be used.
      * @param dataId the data id of {@link Config}
-     * @return <code>true</code> if delete successfully, otherwise <code>false</code>
+     * @return {@code true} if delete successfully, otherwise {@code false}
      */
     default boolean deleteConfig(String group, String dataId) {
         return deleteConfig(DEFAULT_NAMESPACE_ID, group, dataId);
@@ -245,7 +245,7 @@ public interface ConfigClient extends Client {
      * @param group       (optional) the group of {@link Config}.
      *                    if not specified, the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP"} will be used.
      * @param dataId      the data id of {@link Config}
-     * @return <code>true</code> if delete successfully, otherwise <code>false</code>
+     * @return {@code true} if delete successfully, otherwise {@code false}
      */
     default boolean deleteConfig(String namespaceId, String group, String dataId) {
         return deleteConfig(namespaceId, group, dataId, null);
@@ -260,7 +260,7 @@ public interface ConfigClient extends Client {
      *                    if not specified, the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP"} will be used.
      * @param dataId      the data id of {@link Config}
      * @param tag         (optional) the tag of {@link Config}
-     * @return <code>true</code> if delete successfully, otherwise <code>false</code>
+     * @return {@code true} if delete successfully, otherwise {@code false}
      */
     boolean deleteConfig(String namespaceId, String group, String dataId, String tag);
 
@@ -327,7 +327,7 @@ public interface ConfigClient extends Client {
      *
      * @param dataId   the data id of {@link Config}
      * @param revision {@link HistoryConfig#getRevision() the revision of HistoryConfig}
-     * @return {@link HistoryConfig} if found, otherwise <code>null</code>
+     * @return {@link HistoryConfig} if found, otherwise {@code null}
      */
     default HistoryConfig getHistoryConfig(String dataId, long revision) {
         return getHistoryConfig(DEFAULT_GROUP_NAME, dataId, revision);
@@ -341,7 +341,7 @@ public interface ConfigClient extends Client {
      *                 if not specified, the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP"} will be used.
      * @param dataId   the data id of {@link Config}
      * @param revision {@link HistoryConfig#getRevision() the revision of HistoryConfig}
-     * @return {@link HistoryConfig} if found, otherwise <code>null</code>
+     * @return {@link HistoryConfig} if found, otherwise {@code null}
      */
     default HistoryConfig getHistoryConfig(String group, String dataId, long revision) {
         return getHistoryConfig(DEFAULT_NAMESPACE_ID, group, dataId, revision);
@@ -357,7 +357,7 @@ public interface ConfigClient extends Client {
      *                    if not specified, the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP"} will be used.
      * @param dataId      the data id of {@link Config}
      * @param revision    {@link HistoryConfig#getRevision() the revision of HistoryConfig}
-     * @return {@link HistoryConfig} if found, otherwise <code>null</code>
+     * @return {@link HistoryConfig} if found, otherwise {@code null}
      */
     HistoryConfig getHistoryConfig(String namespaceId, String group, String dataId, long revision);
 
@@ -368,7 +368,7 @@ public interface ConfigClient extends Client {
      *
      * @param dataId the data id of {@link Config}
      * @param id     {@link Config#getId()  the id of Config}
-     * @return {@link HistoryConfig} if found, otherwise <code>null</code>
+     * @return {@link HistoryConfig} if found, otherwise {@code null}
      */
     default HistoryConfig getPreviousHistoryConfig(String dataId, String id) {
         return getPreviousHistoryConfig(DEFAULT_GROUP_NAME, dataId, id);
@@ -382,7 +382,7 @@ public interface ConfigClient extends Client {
      *               if not specified, the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP"} will be used.
      * @param dataId the data id of {@link Config}
      * @param id     {@link Config#getId()  the id of Config}
-     * @return {@link HistoryConfig} if found, otherwise <code>null</code>
+     * @return {@link HistoryConfig} if found, otherwise {@code null}
      */
     default HistoryConfig getPreviousHistoryConfig(String group, String dataId, String id) {
         return getPreviousHistoryConfig(DEFAULT_NAMESPACE_ID, group, dataId, id);
@@ -398,7 +398,7 @@ public interface ConfigClient extends Client {
      *                    if not specified, the {@link Constants#DEFAULT_GROUP_NAME "DEFAULT_GROUP"} will be used.
      * @param dataId      the data id of {@link Config}
      * @param id          {@link Config#getId()  the id of Config}
-     * @return {@link HistoryConfig} if found, otherwise <code>null</code>
+     * @return {@link HistoryConfig} if found, otherwise {@code null}
      * @since Nacos 1.4.0
      */
     HistoryConfig getPreviousHistoryConfig(String namespaceId, String group, String dataId, String id);

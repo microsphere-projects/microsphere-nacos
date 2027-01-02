@@ -34,7 +34,7 @@ import static io.microsphere.nacos.client.constants.Constants.READ_TIMEOUT;
 /**
  * The Nacos Client Config
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public class NacosClientConfig implements Serializable {

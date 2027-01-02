@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.common.namespace.NamespaceClient;
 /**
  * The {@link Model model} {@link Class} of namespace in Open API V1
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see NamespaceClient
  * @since 1.0.0
  */

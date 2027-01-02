@@ -40,7 +40,7 @@ import static io.microsphere.nacos.client.constants.Constants.DEFAULT_NAMESPACE_
 /**
  * Nacos Client for Open API V2
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AuthenticationClient
  * @see ConfigClient
  * @see ServiceClient
@@ -120,8 +120,8 @@ public interface NacosClientV2 extends AuthenticationClient, ConfigClient, Servi
     }
 
     /**
-     * Get the registered {@link List list} of {@link ClientInfo} from the specified <code>namespaceId</code>, <code>groupName</code>,
-     * <code>serviceName</code> and <code>ephemeral</code>
+     * Get the registered {@link List list} of {@link ClientInfo} from the specified {@code namespaceId}, {@code groupName},
+     * {@code serviceName} and {@code ephemeral}
      *
      * @param namespaceId     (optional) {@link Namespace#getNamespaceId() the id of namespace}, if not specified,
      *                        the {@link Constants#DEFAULT_NAMESPACE_ID "public" namespace} will be used.
@@ -135,8 +135,8 @@ public interface NacosClientV2 extends AuthenticationClient, ConfigClient, Servi
     }
 
     /**
-     * Get the registered {@link List list} of {@link ClientInfo} from the specified <code>namespaceId</code>, <code>groupName</code>,
-     * <code>serviceName</code>, <code>ephemeral</code>, <code>ip</code> and <code>port</code>
+     * Get the registered {@link List list} of {@link ClientInfo} from the specified {@code namespaceId}, {@code groupName},
+     * {@code serviceName}, {@code ephemeral}, {@code ip} and {@code port}
      *
      * @param namespaceId     (optional) {@link Namespace#getNamespaceId() the id of namespace}, if not specified,
      *                        the {@link Constants#DEFAULT_NAMESPACE_ID "public" namespace} will be used.
@@ -175,8 +175,8 @@ public interface NacosClientV2 extends AuthenticationClient, ConfigClient, Servi
     }
 
     /**
-     * Get the subscribed {@link List list} of {@link ClientInfo} from the specified <code>namespaceId</code>, <code>groupName</code>,
-     * <code>serviceName</code> and <code>ephemeral</code>
+     * Get the subscribed {@link List list} of {@link ClientInfo} from the specified {@code namespaceId}, {@code groupName},
+     * {@code serviceName} and {@code ephemeral}
      *
      * @param namespaceId     (optional) {@link Namespace#getNamespaceId() the id of namespace}, if not specified,
      *                        the {@link Constants#DEFAULT_NAMESPACE_ID "public" namespace} will be used.
@@ -190,8 +190,8 @@ public interface NacosClientV2 extends AuthenticationClient, ConfigClient, Servi
     }
 
     /**
-     * Get the subscribed {@link List list} of {@link ClientInfo} from the specified <code>namespaceId</code>, <code>groupName</code>,
-     * <code>serviceName</code>, <code>ephemeral</code>, <code>ip</code> and <code>port</code>
+     * Get the subscribed {@link List list} of {@link ClientInfo} from the specified {@code namespaceId}, {@code groupName},
+     * {@code serviceName}, {@code ephemeral}, {@code ip} and {@code port}
      *
      * @param namespaceId     (optional) {@link Namespace#getNamespaceId() the id of namespace}, if not specified,
      *                        the {@link Constants#DEFAULT_NAMESPACE_ID "public" namespace} will be used.

@@ -20,27 +20,27 @@ import io.microsphere.nacos.client.Client;
 import io.microsphere.nacos.client.v1.server.model.ServerSwitch;
 
 /**
- * The Client for Nacos {@link ServerSwitch Server Swtich} Open API V1
+ * The Client for Nacos {@link ServerSwitch Server Switch} Open API V1
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ServerSwitch
  * @since 1.0.0
  */
 public interface ServerSwitchClient extends Client {
 
     /**
-     * Get the Nacos {@link ServerSwitch Server Swtich}
+     * Get the Nacos {@link ServerSwitch Server Switch}
      *
      * @return non-null
      */
     ServerSwitch getServerSwitch();
 
     /**
-     * Update the Nacos {@link ServerSwitch Server Swtich}
+     * Update the Nacos {@link ServerSwitch Server Switch}
      *
      * @param switchName  the name of {@link ServerSwitch}
      * @param switchValue the value of {@link ServerSwitch}
-     * @return <code>true</code> if the {@link ServerSwitch} is updated successfully, otherwise <code>false</code>
+     * @return {@code true} if the {@link ServerSwitch} is updated successfully, otherwise {@code false}
      */
     default boolean updateServerSwitch(String switchName, String switchValue) {
         return updateServerSwitch(switchName, switchValue, true);
@@ -52,7 +52,7 @@ public interface ServerSwitchClient extends Client {
      * @param switchName  the name of {@link ServerSwitch}
      * @param switchValue the value of {@link ServerSwitch}
      * @param debug       if affect the local server, true means yes, false means no, default true
-     * @return <code>true</code> if the {@link ServerSwitch} is updated successfully, otherwise <code>false</code>
+     * @return {@code true} if the {@link ServerSwitch} is updated successfully, otherwise {@code false}
      */
     boolean updateServerSwitch(String switchName, String switchValue, boolean debug);
 }

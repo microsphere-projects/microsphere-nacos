@@ -22,7 +22,7 @@ import java.lang.reflect.Type;
 /**
  * The utility class for {@link Type}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Type
  * @since 1.0.0
  */

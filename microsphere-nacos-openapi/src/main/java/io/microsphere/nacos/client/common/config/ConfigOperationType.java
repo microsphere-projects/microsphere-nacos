@@ -19,7 +19,7 @@ package io.microsphere.nacos.client.common.config;
 /**
  * The enumeration of Nacos Configuration Operation Type
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Enum
  * @since 1.0.0
  */

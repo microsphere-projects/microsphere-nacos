@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.common.model.Model;
 /**
  * The result class for Authentication
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AuthorizationManager
  * @since 1.0.0
  */

@@ -24,7 +24,7 @@ import java.util.List;
 /**
  * The Client for Nacos {@link Namespace}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Namespace
  * @since 1.0.0
  */
@@ -41,7 +41,7 @@ public interface NamespaceClient extends Client {
      * Get a single {@link Namespace} by id
      *
      * @param namespaceId The id of {@link Namespace} (required)
-     * @return the instance of {@link Namespace} if found, otherwise <code>null</code>
+     * @return the instance of {@link Namespace} if found, otherwise {@code null}
      */
     Namespace getNamespace(String namespaceId);
 
@@ -50,7 +50,7 @@ public interface NamespaceClient extends Client {
      *
      * @param namespaceId   The id of {@link Namespace} (required)
      * @param namespaceName the name of {@link Namespace} (required)
-     * @return <code>true</code> if successful, otherwise <code>false</code>
+     * @return {@code true} if successful, otherwise {@code false}
      */
     default boolean createNamespace(String namespaceId, String namespaceName) {
         return createNamespace(namespaceId, namespaceName, null);
@@ -62,7 +62,7 @@ public interface NamespaceClient extends Client {
      * @param namespaceId   The id of {@link Namespace} (required)
      * @param namespaceName the name of {@link Namespace} (required)
      * @param namespaceDesc the description of {@link Namespace} (optional)
-     * @return <code>true</code> if successful, otherwise <code>false</code>
+     * @return {@code true} if successful, otherwise {@code false}
      */
     boolean createNamespace(String namespaceId, String namespaceName, String namespaceDesc);
 
@@ -71,7 +71,7 @@ public interface NamespaceClient extends Client {
      *
      * @param namespaceId   The id of {@link Namespace} (required)
      * @param namespaceName the name of {@link Namespace} (required)
-     * @return <code>true</code> if successful, otherwise <code>false</code>
+     * @return {@code true} if successful, otherwise {@code false}
      */
     default boolean updateNamespace(String namespaceId, String namespaceName) {
         return createNamespace(namespaceId, namespaceName, null);
@@ -83,7 +83,7 @@ public interface NamespaceClient extends Client {
      * @param namespaceId   The id of {@link Namespace} (required)
      * @param namespaceName the name of {@link Namespace} (required)
      * @param namespaceDesc the description of {@link Namespace} (optional)
-     * @return <code>true</code> if successful, otherwise <code>false</code>
+     * @return {@code true} if successful, otherwise {@code false}
      */
     boolean updateNamespace(String namespaceId, String namespaceName, String namespaceDesc);
 
@@ -91,7 +91,7 @@ public interface NamespaceClient extends Client {
      * Delete the {@link Namespace} by id
      *
      * @param namespaceId The id of {@link Namespace} (required)
-     * @return <code>true</code> if successful, otherwise <code>false</code>
+     * @return {@code true} if successful, otherwise {@code false}
      */
     boolean deleteNamespace(String namespaceId);
 }

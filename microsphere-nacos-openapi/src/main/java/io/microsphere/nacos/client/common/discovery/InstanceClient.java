@@ -42,7 +42,7 @@ import static io.microsphere.nacos.client.constants.Constants.DEFAULT_NAMESPACE_
 /**
  * The Client for Nacos {@link Service} {@link Instance}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see InstancesList
  * @see Instance
  * @see Service
@@ -133,7 +133,7 @@ public interface InstanceClient extends Client {
      * </table>
      *
      * @param newInstance {@link NewInstance a new instance}
-     * @return <code>true</code> if register successfully, otherwise <code>false</code>
+     * @return {@code true} if register successfully, otherwise {@code false}
      */
     boolean register(NewInstance newInstance);
 
@@ -195,7 +195,7 @@ public interface InstanceClient extends Client {
      * </table>
      *
      * @param deleteInstance {@link DeleteInstance an instance to be deregistered}
-     * @return <code>true</code> if deregister successfully, otherwise <code>false</code>
+     * @return {@code true} if deregister successfully, otherwise {@code false}
      */
     boolean deregister(DeleteInstance deleteInstance);
 
@@ -275,7 +275,7 @@ public interface InstanceClient extends Client {
      * </table>
      *
      * @param updateInstance {@link UpdateInstance an instance to be refreshed}
-     * @return <code>true</code> if refresh successfully, otherwise <code>false</code>
+     * @return {@code true} if refresh successfully, otherwise {@code false}
      */
     boolean refresh(UpdateInstance updateInstance);
 
@@ -603,7 +603,7 @@ public interface InstanceClient extends Client {
      * {@link UpdateHealthInstance Update Instances' Health}
      *
      * @param updateHealthInstance {@link UpdateHealthInstance}
-     * @return <code>true</code> if update successfully, otherwise <code>false</code>
+     * @return {@code true} if update successfully, otherwise {@code false}
      */
     boolean updateHealth(UpdateHealthInstance updateHealthInstance);
 

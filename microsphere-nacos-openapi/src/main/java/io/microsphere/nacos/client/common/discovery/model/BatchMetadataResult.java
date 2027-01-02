@@ -23,7 +23,7 @@ import java.util.List;
 /**
  * The Batch Operation {@link Model model} {@link Class} of Service Instances' Metadata
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Model
  * @since 1.0.0
  */

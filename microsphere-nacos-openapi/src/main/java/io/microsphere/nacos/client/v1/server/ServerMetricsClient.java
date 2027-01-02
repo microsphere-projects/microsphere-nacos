@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.v1.server.model.ServerMetrics;
 /**
  * * The Client for Nacos {@link ServerMetrics Server Metrics} Open API V1
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ServerMetrics
  * @since 1.0.0
  */

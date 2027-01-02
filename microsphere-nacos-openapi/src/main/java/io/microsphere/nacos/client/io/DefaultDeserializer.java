@@ -29,7 +29,7 @@ import static java.util.ServiceLoader.load;
 /**
  * The default {@link Deserializer} class based on {@link Gson}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Deserializer
  * @see Gson
  * @since 1.0.0

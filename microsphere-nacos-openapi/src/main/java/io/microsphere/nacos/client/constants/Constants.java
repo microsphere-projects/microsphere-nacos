@@ -26,7 +26,7 @@ import static java.util.concurrent.TimeUnit.SECONDS;
 /**
  * The Constants
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiRequest
  * @since 1.0.0
  */
@@ -158,7 +158,7 @@ public interface Constants {
     int DEFAULT_PAGE_SIZE = 10;
 
     /**
-     * The default value of healthy-only : <code>false</code>
+     * The default value of healthy-only : {@code false}
      */
     boolean DEFAULT_HEALTHY_ONLY = false;
 

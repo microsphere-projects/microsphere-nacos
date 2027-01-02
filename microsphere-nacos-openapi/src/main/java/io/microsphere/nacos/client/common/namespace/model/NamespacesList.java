@@ -24,7 +24,7 @@ import java.util.List;
 /**
  * The {@link Result} {@link Model} {@link Class} for {@link Namespace Namepace's} {@link List}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Namespace
  * @see Result
  * @see Model

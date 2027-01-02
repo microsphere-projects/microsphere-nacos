@@ -27,7 +27,7 @@ import java.lang.reflect.Type;
 /**
  * The abstract {@link GsonDeserializer} class for {@link BaseConfig}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see BaseConfig
  * @see GsonDeserializer
  * @since 1.0.0

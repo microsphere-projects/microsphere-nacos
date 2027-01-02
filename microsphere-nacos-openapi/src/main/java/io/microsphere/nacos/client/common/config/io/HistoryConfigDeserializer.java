@@ -31,7 +31,7 @@ import static java.lang.Long.parseLong;
 /**
  * The {@link GsonDeserializer} class for {@link HistoryConfig}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see HistoryConfig
  * @see HistoryConfigPageDeserializer
  * @see ConfigClient#getHistoryConfigs(String, String, String, int, int)

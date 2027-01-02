@@ -30,7 +30,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 /**
  * {@link ServersListClient} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ServerSwitchClient
  * @since 1.0.0
  */

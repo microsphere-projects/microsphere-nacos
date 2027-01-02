@@ -33,7 +33,7 @@ import java.util.List;
 /**
  * The {@link GsonDeserializer} class for {@link HistoryConfigPage}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see HistoryConfigPage
  * @see HistoryConfig
  * @see Page

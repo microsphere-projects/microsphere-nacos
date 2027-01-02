@@ -83,7 +83,7 @@ import static io.microsphere.nacos.client.util.TypeUtils.ofParameterizedType;
 /**
  * {@link NacosClientV2} for Open API
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see NacosClientV2
  * @since 1.0.0
  */

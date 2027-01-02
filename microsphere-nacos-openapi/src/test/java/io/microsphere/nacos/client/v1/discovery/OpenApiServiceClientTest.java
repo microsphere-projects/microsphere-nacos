@@ -39,7 +39,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 /**
  * {@link OpenApiServiceClient} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ServiceClient
  * @see OpenApiServiceClient
  * @since 1.0.0
@@ -125,7 +125,7 @@ public class OpenApiServiceClientTest extends OpenApiTest {
         Selector selector = new Selector();
         selector.setType("none");
         service.setSelector(selector);
-        Map<String, String> metadata = singletonMap("servce.name", TEST_SERVICE_NAME);
+        Map<String, String> metadata = singletonMap("service.name", TEST_SERVICE_NAME);
         service.setMetadata(metadata);
         return service;
     }

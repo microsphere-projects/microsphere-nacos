@@ -36,7 +36,7 @@ import static java.lang.String.format;
 /**
  * The Abstract {@link OpenApiClient}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiClient
  * @since 1.0.0
  */

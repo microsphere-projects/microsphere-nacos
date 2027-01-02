@@ -41,7 +41,7 @@ import java.lang.reflect.Type;
  * }
  * </pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ClientSubscriber
  * @see GsonDeserializer
  * @since 1.0.0

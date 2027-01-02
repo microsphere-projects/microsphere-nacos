@@ -21,7 +21,7 @@ import java.lang.reflect.Type;
 /**
  * The enumeration for Open API Request Headers
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see OpenApiRequest
  * @see OpenApiRequestParam
  * @since 1.0.0

@@ -21,7 +21,7 @@ import io.microsphere.nacos.client.common.model.Model;
 /**
  * The abstract {@link Model model} {@link Class} for Nacos Configuration
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Model
  * @since 1.0.0
  */

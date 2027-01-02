@@ -22,7 +22,7 @@ import io.microsphere.nacos.client.constants.Constants;
 /**
  * The Nacos Discoverable {@link Model} {@link Class}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Model
  * @since 1.0.0
  */

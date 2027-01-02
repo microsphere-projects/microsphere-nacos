@@ -23,7 +23,7 @@ import java.util.List;
 /**
  * The List {@link Model model} {@link Class} of {@link Server Servers}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Server
  * @since 1.0.0
  */

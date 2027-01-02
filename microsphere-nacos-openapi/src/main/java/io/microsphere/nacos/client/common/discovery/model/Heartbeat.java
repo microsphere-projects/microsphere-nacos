@@ -21,7 +21,7 @@ import io.microsphere.nacos.client.common.model.Model;
 /**
  * The {@link Model} {@link Class} for Nacos {@link Instance Instance's} Heartbeat
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Model
  * @since 1.0.0
  */
